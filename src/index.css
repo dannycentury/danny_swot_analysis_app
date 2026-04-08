@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .swot-card {
+    @apply rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300 p-6 cursor-pointer h-full;
+  }
+
+  .swot-strength {
+    @apply bg-swot-strength/10 border-2 border-swot-strength;
+  }
+
+  .swot-weakness {
+    @apply bg-swot-weakness/10 border-2 border-swot-weakness;
+  }
+
+  .swot-opportunity {
+    @apply bg-swot-opportunity/10 border-2 border-swot-opportunity;
+  }
+
+  .swot-threat {
+    @apply bg-swot-threat/10 border-2 border-swot-threat;
+  }
+
+  .example-tab {
+    @apply px-6 py-3 font-medium text-sm border-b-2 border-transparent transition-colors;
+  }
+
+  .example-tab.active {
+    @apply border-b-2 border-blue-600 text-blue-600;
+  }
+}
